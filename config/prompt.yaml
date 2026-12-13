@@ -1,0 +1,7 @@
+# Flat settings file read by lib/config.sh when the shell starts.
+theme: default
+separator: " | "
+show_exit: true
+show_git: true
+max_branch_len: 24
+user_color: cyan
